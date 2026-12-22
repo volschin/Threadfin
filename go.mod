@@ -6,7 +6,7 @@ require (
 	github.com/avfs/avfs v0.35.0
 	github.com/gorilla/websocket v1.5.3
 	github.com/hashicorp/go-version v1.9.0
-	github.com/koron/go-ssdp v0.9.1
+	github.com/koron/go-ssdp v0.9.2
 	golang.org/x/crypto v0.62.0
 	golang.org/x/sys v0.51.0
 	golang.org/x/text v0.45.0
